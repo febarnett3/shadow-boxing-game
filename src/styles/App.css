@@ -1,0 +1,116 @@
+/* Import arcade font */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+/* Reset & global */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e1e2f, #121212);
+  color: #f0f0f0;
+  font-family: "Press Start 2P", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main game container */
+.game-container {
+  max-width: 700px;
+  width: 90%;
+  background: rgba(0, 0, 0, 0.75);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+/* Headings */
+h1,
+h2 {
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+/* General text */
+p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Buttons */
+button {
+  margin: 0.5rem;
+  padding: 1rem 2rem;
+  font-size: 0.9rem;
+  font-family: "Press Start 2P", monospace;
+  border: none;
+  border-radius: 12px;
+  background: #0077ff;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 119, 255, 0.7);
+  transition: transform 0.1s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button:hover {
+  background: #005bcc;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 119, 255, 1);
+}
+
+/* Result feedback text */
+.result-text {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+.result-hit {
+  color: #2ecc71; /* green */
+}
+.result-miss {
+  color: #e74c3c; /* red */
+}
+.result-info {
+  color: #f1c40f; /* yellow */
+}
+
+/* Flash animations */
+.flash-green {
+  animation: flashGreen 0.5s ease;
+}
+.flash-red {
+  animation: flashRed 0.5s ease;
+}
+.flash-yellow {
+  animation: flashYellow 0.5s ease;
+}
+
+@keyframes flashGreen {
+  0% {
+    background-color: #2ecc71;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+@keyframes flashRed {
+  0% {
+    background-color: #e74c3c;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+@keyframes flashYellow {
+  0% {
+    background-color: #f1c40f;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
